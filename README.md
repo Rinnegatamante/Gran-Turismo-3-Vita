@@ -1,6 +1,6 @@
 # Gran Turismo 3 A-Spec Vita
 
-<img src="shot1.jpg"></img><br>
+<img src="shot1.png"></img><br>
 
 Port of Gran Turismo 3 A-Spec for PSVita based off [GT3 Revisited](https://github.com/matt-pulsipher/GT3-revisited), an open-source reimplementation of the PS2 game's engine.
 
