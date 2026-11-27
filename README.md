@@ -22,6 +22,7 @@ Port of Gran Turismo 3 A-Spec for PSVita based off [GT3 Revisited](https://githu
 ## How to Install
 
 - Install `libshacccg.suprx`, if you don't have it already, by following [this guide](https://samilops2.gitbook.io/vita-troubleshooting-guide/shader-compiler/extract-libshacccg.suprx).
+- Install [CapUnlocker](https://github.com/GrapheneCt/CapUnlocker/tree/master).
 - Install the vpk from the Release tab.
 - Place the iso file of `Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc)` for PS2 named as `gt3.iso` in `ux0:data/gt3r`.
 
