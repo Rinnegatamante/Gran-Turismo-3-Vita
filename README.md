@@ -1,0 +1,38 @@
+# Gran Turismo 3 A-Spec Vita
+
+<img src="shot1.jpg"></img><br>
+
+Port of Gran Turismo 3 A-Spec for PSVita based off [GT3 Revisited](https://github.com/matt-pulsipher/GT3-revisited), an open-source reimplementation of the PS2 game's engine.
+
+## Features
+
+- 960x544 internal resolution.
+- Uncapped framerate up to 60 FPS, with an optional 30 FPS lock (Defaults off).
+- Support for MSAA (up to 4x, defaults to 2x).
+- The whole game: GT Mode, Arcade, licences, time trials and the Replay Theater with its Analyzer.
+- Physics, AI and race rules ported from the original routine by routine.
+- Rear-view mirror, car reflections and road sheen rendered as on PS2.
+- Optional on-screen FPS counter.
+
+## Special Controls
+
+- Backing out of GT3's title screen opens the GT3 Revisited home menu, where Settings (display, controls, sound) can be found.
+- Select changes the camera view during races.
+
+## How to Install
+
+- Install `libshacccg.suprx`, if you don't have it already, by following [this guide](https://samilops2.gitbook.io/vita-troubleshooting-guide/shader-compiler/extract-libshacccg.suprx).
+- Install the vpk from the Release tab.
+- Place the iso file of `Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc)` for PS2 named as `gt3.iso` in `ux0:data/gt3r`.
+
+## Changelog
+
+### v.1.0
+
+- Initial release.
+
+## Credits
+
+- Matthew Pulsipher and everyone involved in [GT3 Revisited](https://github.com/matt-pulsipher/GT3-revisited)
+- VICEMAJU and Nevak for testing the game.
+- But and robin994 for the Livearea assets.
