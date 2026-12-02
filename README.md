@@ -28,6 +28,14 @@ Port of Gran Turismo 3 A-Spec for PSVita based off [GT3 Revisited](https://githu
 
 ## Changelog
 
+### v.1.1
+
+- Updated GT3-Revisited core to v.0.9.2.
+- Fixed a bug causing ghost presses in some menus.
+- Disabled rear touchpad, now pressing it won't trigger anymore the touch overlay.
+- Fixed a bug causing audio/video desync on the opening FMV.
+- Fixed a bug causing gamma correction to cause pitch black renderer.
+
 ### v.1.0
 
 - Initial release.
