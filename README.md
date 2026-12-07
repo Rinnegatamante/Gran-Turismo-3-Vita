@@ -28,6 +28,14 @@ Port of Gran Turismo 3 A-Spec for PSVita based off [GT3 Revisited](https://githu
 
 ## Changelog
 
+### v.1.2
+
+- Updated GT3-Revisited core to v.0.9.4.
+- Fixed filesystem resolution preventing certain mods and custom audio tracks to work properly.
+- Fixed a bug that could've potentially lead to replays failing to save.
+- Fixed incorrect models loading on certain mods.
+- Further optimized the renderer, reducing GPU workload for an amount that can give up to 5% of performance improvements.
+
 ### v.1.1
 
 - Updated GT3-Revisited core to v.0.9.2.
