@@ -35,6 +35,7 @@ Port of Gran Turismo 3 A-Spec for PSVita based off [GT3 Revisited](https://githu
 - Fixed a bug that could've potentially lead to replays failing to save.
 - Fixed incorrect models loading on certain mods.
 - Further optimized the renderer, reducing GPU workload for an amount that can give up to 5% of performance improvements.
+- Fixed an out of memory issue preventing to access the IB-3 license.
 
 ### v.1.1
 
