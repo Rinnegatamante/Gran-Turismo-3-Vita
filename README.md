@@ -28,6 +28,16 @@ Port of Gran Turismo 3 A-Spec for PSVita based off [GT3 Revisited](https://githu
 
 ## Changelog
 
+### v.1.3
+
+- Updated GT3-Revisited core to v.0.9.5.
+- Reduced overall VRAM usage of the game by approximately 10-15 MBs (Which are now available for more complex mods).
+- Reduced car models loading times.
+- Reduced memory spikes during loadings (those could've lead to std:bad_alloc or crashes).
+- Fixed a bug causing MSAA to not be properly working on certain circumstances.
+- Fixed a threads leak resulting in a small but constant memory growth.
+- Fixed a bug that could've caused first frame after a stage loaded to show some incorrect textures.
+
 ### v.1.2
 
 - Updated GT3-Revisited core to v.0.9.4.
