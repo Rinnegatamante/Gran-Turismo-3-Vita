@@ -25,8 +25,18 @@ Port of Gran Turismo 3 A-Spec for PSVita based off [GT3 Revisited](https://githu
 - Install [CapUnlocker](https://github.com/GrapheneCt/CapUnlocker/tree/master).
 - Install the vpk from the Release tab.
 - Place the iso file of `Gran Turismo 3 A-Spec (SCUS-97102 NTSC-U, or the PBPX-95503 bundle disc)` for PS2 named as `gt3.iso` in `ux0:data/gt3r`.
+- (Optional) Install [GameOS](https://github.com/shoui520/PSP2-GameOS) for increased mods support.
 
 ## Changelog
+
+### v.1.4
+
+- Fixed a bug in mipmaps handling resulting in a few textures (eg: trees) occasionally corrupting at long distances.
+- Optimized the video decoder: videos should now have less stuttering issues.
+- Optimized the audio decoder: this will greatly reduce load on the 4th core and resolve any audio crackling issue.
+- Optimized reflections calculations: now CPU usage is significantly lower for those effects (particularly noticeable in rainy stages).
+- Reduced memory usage for car mods, allowing for more complex mods to be used.
+- Added support for GameOS: now if GameOS is installed, you'll be able to launch the game in GameOS mode that will ensure an extra 64MB of available memory for more complex mods support.
 
 ### v.1.3
 
@@ -64,3 +74,4 @@ Port of Gran Turismo 3 A-Spec for PSVita based off [GT3 Revisited](https://githu
 - Matthew Pulsipher and everyone involved in [GT3 Revisited](https://github.com/matt-pulsipher/GT3-revisited)
 - VICEMAJU and Nevak for testing the game.
 - But and robin994 for the Livearea assets.
+- shoui520 for [GameOS](https://github.com/shoui520/PSP2-GameOS).
